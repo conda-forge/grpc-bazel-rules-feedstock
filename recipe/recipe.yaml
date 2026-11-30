@@ -1,5 +1,5 @@
 context:
-  version: "1.85.4"
+  version: "1.86.0"
 
 package:
   name: grpc-bazel-rules
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/grpc/grpc/archive/v${{ version }}.tar.gz
-  sha256: e2382869a2837e2e4f9d5ad291ae8e4b256d44def4d6839c2930a9f7b433249a
+  sha256: 03d350c8823a82a01612032a564a98d98bf20755d66dbc23107a853c5517cf32
   patches:
     - 0001-Adjust-to-support-xla-specific-features.patch
 
